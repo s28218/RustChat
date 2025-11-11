@@ -1,0 +1,15 @@
+[package]
+name = "untitled"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+aes = "0.7"
+block-modes = "0.8.1"
+block-padding = "0.2.1"
+hex = "0.4"
+
+
+
+
